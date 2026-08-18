@@ -1,0 +1,8 @@
+.notification {
+    @apply fixed bottom-4 right-4 px-4 py-2 rounded-lg shadow-lg;
+    @apply bg-green-200 text-green-800;
+  }
+  
+  .notification-dark {
+    @apply bg-green-700 text-white;
+  }

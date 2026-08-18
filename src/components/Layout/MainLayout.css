@@ -1,0 +1,11 @@
+.main-layout {
+    @apply min-h-screen;
+  }
+  
+  .main-layout.dark {
+    @apply bg-gray-900 text-white;
+  }
+  
+  .main-layout:not(.dark) {
+    @apply bg-gray-100 text-gray-900;
+  }

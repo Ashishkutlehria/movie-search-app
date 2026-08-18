@@ -1,0 +1,27 @@
+.btn {
+    @apply px-4 py-2 rounded transition font-medium text-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white;
+  }
+  
+  .dark .btn-primary {
+    @apply bg-blue-500 hover:bg-blue-600;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800;
+  }
+  
+  .dark .btn-secondary {
+    @apply bg-gray-700 hover:bg-gray-600 text-gray-100;
+  }
+  
+  .btn-light {
+    @apply text-gray-800;
+  }
+  
+  .btn-dark {
+    @apply text-gray-100;
+  }

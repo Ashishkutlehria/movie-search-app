@@ -1,0 +1,64 @@
+.movie-card {
+    @apply flex flex-col sm:flex-row w-[48%] h-52 rounded-lg shadow-lg overflow-hidden transition cursor-pointer;
+    @apply bg-white hover:bg-gray-100;
+  }
+  
+  .movie-card-dark {
+    @apply bg-gray-800 hover:bg-gray-700 text-white;
+  }
+  
+  .movie-card.watched {
+    @apply opacity-80 border-l-4 border-green-400;
+  }
+  
+  .dark .movie-card.watched {
+    @apply opacity-70 border-green-500;
+  }
+  
+  .movie-card-poster {
+    @apply w-full sm:w-1/3 object-cover;
+  }
+  
+  .movie-card-content {
+    @apply p-4 sm:w-2/3 relative;
+  }
+  
+  .movie-card-title {
+    @apply text-xl font-bold mb-2;
+  }
+  
+  .movie-card-text {
+    @apply text-sm mb-1;
+  }
+  
+  .movie-card-favorite {
+    @apply absolute bottom-2 right-2 text-2xl cursor-pointer;
+  }
+  
+  .movie-card-actions {
+    @apply mt-2 flex gap-2;
+  }
+  
+  .movie-card-action-btn {
+    @apply px-2 py-1 text-xs rounded;
+  }
+  
+  .watched-btn {
+    @apply bg-green-500 text-white;
+  }
+  
+  .dark .watched-btn {
+    @apply bg-green-600;
+  }
+  
+  .remove-btn {
+    @apply bg-red-200 text-red-800;
+  }
+  
+  .dark .remove-btn {
+    @apply bg-red-700 text-white;
+  }
+  
+  .movie-card-added-date {
+    @apply text-xs mt-2 opacity-70;
+  }
